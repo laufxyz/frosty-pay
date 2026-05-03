@@ -1,0 +1,58 @@
+
+> frosty-pay@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1408ms
+ ✓ Compiled /middleware in 411ms (125 modules)
+ ○ Compiling /onboarding ...
+ ✓ Compiled /onboarding in 2.9s (661 modules)
+ GET /register 200 in 3026ms
+ GET /onboarding 200 in 3030ms
+ GET /login 200 in 3031ms
+ ✓ Compiled /_not-found in 213ms (641 modules)
+ GET / 404 in 336ms
+ GET / 404 in 71ms
+ ✓ Compiled in 102ms (335 modules)
+ ✓ Compiled in 133ms (766 modules)
+ ✓ Compiled / in 97ms (547 modules)
+ GET / 307 in 235ms
+ GET / 307 in 109ms
+ ✓ Compiled /login in 203ms (311 modules)
+ GET /login 200 in 340ms
+ ✓ Compiled /register in 82ms (315 modules)
+ ✓ Compiled in 147ms (334 modules)
+ ✓ Compiled in 81ms (334 modules)
+ ✓ Compiled in 124ms (752 modules)
+ ✓ Compiled in 95ms (334 modules)
+ ✓ Compiled in 145ms (334 modules)
+ ✓ Compiled in 77ms (334 modules)
+ ✓ Compiled in 74ms (334 modules)
+ ✓ Compiled in 125ms (752 modules)
+ ✓ Compiled in 87ms (334 modules)
+ ✓ Compiled in 98ms (334 modules)
+ ✓ Compiled in 103ms (752 modules)
+ ✓ Compiled in 111ms (334 modules)
+ ✓ Compiled in 77ms (334 modules)
+ ✓ Compiled in 94ms (334 modules)
+ ✓ Compiled in 94ms (334 modules)
+ ✓ Compiled in 144ms (334 modules)
+ ✓ Compiled in 114ms (334 modules)
+ ✓ Compiled in 64ms (334 modules)
+ ✓ Compiled in 109ms (334 modules)
+ ✓ Compiled in 151ms (752 modules)
+   Reload env: .env.local
+ ✓ Compiled in 119ms (752 modules)
+ ✓ Compiled / in 245ms (315 modules)
+ GET / 307 in 365ms
+ GET /login 200 in 70ms
+ ✓ Compiled /dashboard in 220ms (647 modules)
+ ✓ Compiled /cobrancas in 138ms (653 modules)
+ ✓ Compiled /loja in 157ms (659 modules)
+ ✓ Compiled /configuracoes/servicos in 187ms (665 modules)
+ ✓ Compiled /agenda in 177ms (671 modules)
+ GET /configuracoes/servicos 200 in 87ms
