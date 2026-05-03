@@ -34,14 +34,14 @@ export async function POST(request: Request) {
   const expectedToken = process.env.ASAAS_WEBHOOK_TOKEN
 
   if (!expectedToken) {
-    console.error('[webhook/asaas] ASAAS_WEBHOOK_TOKEN não configurado')
+    console.error('[webhooks/asaas] ASAAS_WEBHOOK_TOKEN não configurado')
     return NextResponse.json({ error: 'Webhook não configurado' }, { status: 503 })
   }
 
   const receivedToken = request.headers.get('asaas-access-token')
 
   if (receivedToken !== expectedToken) {
-    console.warn('[webhook/asaas] Token inválido — descartando requisição')
+    console.warn('[webhooks/asaas] Token inválido — descartando requisição')
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
 
@@ -68,7 +68,7 @@ export async function POST(request: Request) {
   const ref = payment?.externalReference
 
   if (!ref) {
-    console.warn('[webhook/asaas] Evento sem externalReference:', payment?.id)
+    console.warn('[webhooks/asaas] Evento sem externalReference:', payment?.id)
     return NextResponse.json({ received: true, handled: false })
   }
 
@@ -90,7 +90,7 @@ export async function POST(request: Request) {
       .single()
 
     if (subError) {
-      console.error('[webhook/asaas] Falha ao ativar assinatura:', subError)
+      console.error('[webhooks/asaas] Falha ao ativar assinatura:', subError)
       return NextResponse.json({ error: 'Erro ao ativar assinatura' }, { status: 500 })
     }
 
@@ -116,7 +116,7 @@ export async function POST(request: Request) {
     .select('id')
 
   if (error) {
-    console.error('[webhook/asaas] Falha ao atualizar agendamento:', error)
+    console.error('[webhooks/asaas] Falha ao atualizar agendamento:', error)
     // Retorna 500 para Asaas retentar automaticamente
     return NextResponse.json({ error: 'Erro ao persistir status' }, { status: 500 })
   }
@@ -124,7 +124,7 @@ export async function POST(request: Request) {
   const updated = (updatedRows?.length ?? 0) > 0
 
   if (!updated) {
-    console.info('[webhook/asaas] Nenhum agendamento atualizado para:', appointmentId)
+    console.info('[webhooks/asaas] Nenhum agendamento atualizado para:', appointmentId)
   }
 
   // ── 6. Frosty Coins + email ───────────────────────────────────────────────
